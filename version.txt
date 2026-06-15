@@ -1,0 +1,29 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x4,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        u'040904B0',
+        [
+          StringStruct(u'CompanyName', u'ПАО НЕФАЗ'),
+          StringStruct(u'ProductName', u'Модуль управления заявками на транспорт'),
+          StringStruct(u'FileDescription', u'Отчёт по производственной практике'),
+          StringStruct(u'FileVersion', u'1.0.0.0'),
+          StringStruct(u'ProductVersion', u'1.0.0.0'),
+          StringStruct(u'LegalCopyright', u'Garaev Danil'),
+          StringStruct(u'OriginalFilename', u'NEFAZ_TransportModule.exe'),
+        ])
+    ]),
+    VarFileInfo([VarStruct(u'Translation', [1049, 1200])])
+  ]
+)
